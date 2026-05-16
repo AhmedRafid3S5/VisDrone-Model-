@@ -1,5 +1,5 @@
 ## Click image to read full report
-[![PDF Preview]("Processed Outputs - Counting Humans\inference_result_plot.jpg")](Report.pdf)
+[![PDF Preview](inference_result_plot.jpg)](Report.pdf)
 
 ## Directory Legend
 - Evaluation Graphs/ - Plots and charts generated during evaluation.
